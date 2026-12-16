@@ -1,44 +1,54 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Samiullah - Portfolio</title>
+<title>Samiullah Freelancer - Portfolio</title>
 <style>
-body { font-family: Arial; text-align: center; background: #f4f4f4; margin: 0; }
-.header { background: #111; color: white; padding: 50px 20px; }
-.header h1 { font-size: 40px; margin: 0; }
-.header p { color: #00ffcc; font-size: 18px; }
-.box { background: white; margin: 20px; padding: 20px; border-radius: 15px; }
-button { background: #111; color: white; padding: 12px 25px; border: none; border-radius: 8px; font-size: 16px; }
-a { color: white; text-decoration: none; }
+body{margin:0;font-family:Arial;background:#0a1628;color:white}
+.nav{background:#12233d;padding:15px 30px;display:flex;justify-content:space-between;align-items:center}
+.nav b{color:#0088ff;font-size:22px}
+.nav a{color:white;text-decoration:none;margin:0 10px}
+.hero{display:flex;justify-content:space-around;align-items:center;padding:50px 20px;flex-wrap:wrap}
+.hero h1{font-size:45px;margin:5px 0}
+.hero h1 span{color:#0088ff}
+.hero h2{font-size:26px}
+.hero h2 span{color:#0088ff}
+.hero p{color:#ccc;max-width:450px;line-height:1.6}
+.pic{width:260px;height:260px;border-radius:50%;border:4px solid #0088ff;box-shadow:0 0 30px #0088ff;background:#333;display:flex;align-items:center;justify-content:center;font-size:80px}
+.btn1{background:#0088ff;color:white;padding:12px 25px;border:none;border-radius:25px;font-size:16px;margin:5px}
+.btn2{background:transparent;color:white;padding:12px 25px;border:2px solid #0088ff;border-radius:25px;font-size:16px;margin:5px}
+.box{background:#12233d;margin:20px;padding:30px;border-radius:15px}
+.box h2{font-size:32px}
+.skill{margin:15px 0}
+.bar{background:#1e3555;height:12px;border-radius:10px;overflow:hidden}
+.fill{background:#0088ff;height:100%}
+.projects{display:flex;gap:20px;flex-wrap:wrap}
+.card{background:#0a1628;padding:20px;border-radius:12px;width:280px}
+.card a{color:#0088ff;text-decoration:none}
+.contact{background:#12233d;padding:30px;text-align:center;margin-top:20px}
 </style>
 </head>
 <body>
-
-<div class="header">
-<h1>Samiullah Yasir</h1>
-<p>Web Developer | AI Chatbot Developer</p>
-<p>Haripur, Pakistan</p>
+<div class="nav"><b>SF > | Samiullah Freelancer</b><div><a href="#">Home</a><a href="#">Projects</a><a href="#">Skills</a><a href="#">About</a><a href="#">Contact</a></div></div>
+<div class="hero"><div>
+<p style="font-size:24px">Hi, I'm</p>
+<h1>Samiullah <span>Freelancer</span></h1>
+<h2>Website Developer & <span>Python Developer</span></h2>
+<p>I create modern & creative websites, turn your ideas into beautiful digital experiences.</p>
+<br>
+<button class="btn1">Hire Me</button>
+<button class="btn2">Download CV</button>
+</div><div class="pic">👨‍💻</div></div>
+<div class="box"><h2>About Me</h2><p style="color:#ccc;line-height:1.7">I'm Samiullah Freelancer. I am Passionate Frontend Developer with a strong interest in web technologies, Python, HTML, CSS and Website Development. I help businesses and shops get beautiful websites.</p></div>
+<div class="box"><h2>My Skills</h2>
+<div class="skill">HTML<div class="bar"><div class="fill" style="width:95%"></div></div></div>
+<div class="skill">CSS<div class="bar"><div class="fill" style="width:90%"></div></div></div>
+<div class="skill">Python<div class="bar"><div class="fill" style="width:80%"></div></div></div>
+<div class="skill">Website Development<div class="bar"><div class="fill" style="width:92%"></div></div></div>
 </div>
-
-<div class="box">
-<h2>About Me</h2>
-<p>I am a Computer Science student from Pakistan. I build modern websites and AI chatbots for businesses.</p>
-</div>
-
-<div class="box">
-<h2>My Skills</h2>
-<p>✅ HTML - CSS - JavaScript</p>
-<p>✅ AI Chatbots</p>
-<p>✅ GitHub - Portfolio Websites</p>
-</div>
-
-<div class="box">
-<h2>Contact Me</h2>
-<p>For work, contact me on Fiverr</p>
-<button><a href="#">Hire Me on Fiverr</a></button>
-</div>
-
-<p>Made by Samiullah © 2026</p>
-
+<div class="box"><h2>My Projects</h2><div class="projects">
+<div class="card"><h3>My Portfolio Website</h3><a href="https://samiullahyasir2010-dot.github.io/my-first-website/">Open Project</a><p style="color:#ccc">My personal portfolio with my skills and contact.</p></div>
+<div class="card"><h3>Delicious Restaurant Website</h3><a href="https://samiullahyasir2010-dot.github.io/restaurant-website/">Open Project</a><p style="color:#ccc">Restaurant website with menu, prices and contact.</p></div>
+</div></div>
+<div class="contact"><h2>Contact Me</h2><p>Phone: 0300-1234567</p><p>Location: Haripur, Pakistan</p><p>Available for Freelance Work on Fiverr & Upwork</p><button class="btn1">Contact Me</button></div>
 </body>
 </html>
