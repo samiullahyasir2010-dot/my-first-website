@@ -16,7 +16,7 @@ a { color: white; text-decoration: none; }
 
 <div class="header">
 <h1>Samiullah Yasir</h1>
-<p>Web Developer | AI Chatbot Developer</p>
+<p>Web Developer</p>
 <p>Haripur, Pakistan</p>
 </div>
 
@@ -28,7 +28,6 @@ a { color: white; text-decoration: none; }
 <div class="box">
 <h2>My Skills</h2>
 <p>✅ HTML - CSS - JavaScript</p>
-<p>✅ AI Chatbots</p>
 <p>✅ GitHub - Portfolio Websites</p>
 </div>
 
